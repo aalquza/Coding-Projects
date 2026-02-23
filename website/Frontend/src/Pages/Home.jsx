@@ -27,9 +27,9 @@ const Home = React.forwardRef((props, ref) => {
             <span>MAD</span>
           </div>
         </div>
-            {/*Engineer/coder/sales rep Section*/}
+            {/*Engineer/sales rep Section*/}
         <div className="font-poppins text-red-orange text-[1rem] sm:text-[1.5rem] md:text-[1.5rem] lg:text-[1.5rem] xl:text-[2rem] tracking-[.02rem] ">
-          Engineer | Coder | Sales Rep.
+          Engineer | Sales Rep.
         </div>
       </motion.div>
       <motion.img
